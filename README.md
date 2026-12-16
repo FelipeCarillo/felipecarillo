@@ -21,8 +21,8 @@ Previously at BTG Pactual (cloud, full stack and GenAI) and Safra. Computer Scie
 - **Data and ML:** PostgreSQL, Elasticsearch, vector search, PyTorch, scikit-learn
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,fastapi,aws,azure,docker,kubernetes,postgres,redis,react,nextjs,pytorch,githubactions,linux&theme=dark&perline=14">
-  <img alt="Stack: Python, TypeScript, FastAPI, AWS, Azure, Docker, Kubernetes, PostgreSQL, Redis, React, Next.js, PyTorch, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=python,ts,fastapi,aws,azure,docker,kubernetes,postgres,redis,react,nextjs,pytorch,githubactions,linux&theme=light&perline=14">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cfastapi%2Caws%2Cazure%2Cdocker%2Ckubernetes%2Cpostgres%2Credis%2Creact%2Cnextjs%2Cpytorch%2Cgithubactions%2Clinux&theme=dark&perline=14">
+  <img alt="Stack: Python, TypeScript, FastAPI, AWS, Azure, Docker, Kubernetes, PostgreSQL, Redis, React, Next.js, PyTorch, GitHub Actions, Linux" src="https://skillicons.dev/icons?i=python%2Cts%2Cfastapi%2Caws%2Cazure%2Cdocker%2Ckubernetes%2Cpostgres%2Credis%2Creact%2Cnextjs%2Cpytorch%2Cgithubactions%2Clinux&theme=light&perline=14">
 </picture>
 
 ## Experience
