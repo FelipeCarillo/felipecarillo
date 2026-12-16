@@ -1,6 +1,6 @@
 # Felipe Carillo
 
-**Sr Engineer · Tech Lead at Itaú Unibanco**
+**Sr Engineer · Tech Lead at Itaú Unibanco**<br>
 Building AI systems in production, end to end.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-felipecarillo-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipecarillo/)
